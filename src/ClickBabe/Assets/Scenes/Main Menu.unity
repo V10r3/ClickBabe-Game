@@ -292,7 +292,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -723,7 +723,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 5396170918588834687, guid: 2817e195f01509a4190db9a9aceea04f, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -834,7 +834,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -909,7 +909,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -984,7 +984,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 5396170918588834687, guid: 2817e195f01509a4190db9a9aceea04f, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1059,7 +1059,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -8252085686160812853, guid: bc9f3dfadb7fd41408803f5ec9d3f141, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1213,7 +1213,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1365,7 +1365,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -736719207651976788, guid: bc9f3dfadb7fd41408803f5ec9d3f141, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1688,7 +1688,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 33363725635070822, guid: 83bace76b1b574a40b0d93d37c593e9b, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1778,7 +1778,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1902,7 +1902,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 647475901943899429, guid: bc9f3dfadb7fd41408803f5ec9d3f141, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1977,7 +1977,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -6383497320570576067, guid: 582efc1a8e1633741ab04370af3018e2, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2136,7 +2136,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -4548455104902304520, guid: 83bace76b1b574a40b0d93d37c593e9b, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2299,7 +2299,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -5392625257635239999, guid: 83bace76b1b574a40b0d93d37c593e9b, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2561,7 +2561,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -6383497320570576067, guid: 582efc1a8e1633741ab04370af3018e2, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2835,7 +2835,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -1471921311887587316, guid: dd12262c837ffdd41b25b0179c2cfdc7, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2910,7 +2910,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -3062340913688694923, guid: 588d9cc74a840dc439a2b846f6a21d9c, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3066,7 +3066,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 4591885886604598220, guid: 9805e87b6fd08af48b70005b92cb516a, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3229,7 +3229,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2131461722}
   - component: {fileID: 2131461725}
-  - component: {fileID: 2131461724}
   - component: {fileID: 2131461723}
   - component: {fileID: 2131461726}
   m_Layer: 5
@@ -3300,7 +3299,7 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 2131461724}
+  m_TargetGraphic: {fileID: 0}
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
@@ -3328,36 +3327,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &2131461724
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2131461721}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 2100000, guid: d4e49cb33d6dea6428eb56d8cd0919dd, type: 2}
-  m_Color: {r: 0.21960786, g: 0.21960786, b: 0.21960786, a: 0}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!222 &2131461725
 CanvasRenderer:
   m_ObjectHideFlags: 0
