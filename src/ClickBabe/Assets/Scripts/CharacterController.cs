@@ -16,8 +16,12 @@ public class CharacterController : MonoBehaviour
     [SerializeField] private float heartFadeDuration = 0.5f;
     [SerializeField] private float heartFloatDistance = 50f;
 
+    [Header("Sprite Thresholds")]
+    [SerializeField] private float[] spriteThresholds = new float[] { 0.25f, 0.5f };
+
     private Vector3 originalScale;
     private Coroutine animationCoroutine;
+    private int currentSpriteIndex = 0;
 
     public event System.Action OnCharacterClicked;
 
@@ -44,19 +48,29 @@ public class CharacterController : MonoBehaviour
         animationCoroutine = StartCoroutine(ClickAnimation());
     }
 
-    public void UpdateSprite(int progressValue)
+    public void UpdateSprite(int currentProgress, int maxProgress)
     {
-        switch (progressValue)
+        if (maxProgress == 0) return;
+
+        float progressPercentage = (float)currentProgress / maxProgress;
+        int targetSpriteIndex = 0;
+
+        // Determine which sprite should be active based on percentage
+        for (int i = 0; i < spriteThresholds.Length; i++)
         {
-            case 2500:
-                playerSprites[0].SetActive(false);
-                playerSprites[1].SetActive(true);
-                Debug.Log("Swapped Sprite");
-                break;
-            case 5000:
-                playerSprites[1].SetActive(false);
-                playerSprites[2].SetActive(true);
-                break;
+            if (progressPercentage >= spriteThresholds[i])
+            {
+                targetSpriteIndex = i + 1;
+            }
+        }
+
+        // Only update if sprite needs to change
+        if (targetSpriteIndex != currentSpriteIndex && targetSpriteIndex < playerSprites.Length)
+        {
+            playerSprites[currentSpriteIndex].SetActive(false);
+            playerSprites[targetSpriteIndex].SetActive(true);
+            currentSpriteIndex = targetSpriteIndex;
+            Debug.Log($"Swapped to Sprite {currentSpriteIndex} at {progressPercentage:P0}");
         }
     }
 

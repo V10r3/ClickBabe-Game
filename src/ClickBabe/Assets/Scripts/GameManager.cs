@@ -49,12 +49,7 @@ public class GameManager : MonoBehaviour
 
     private void CheckSpriteUpdates()
     {
-        int currentProgress = progressManager.CurrentProgress;
-
-        if (currentProgress == 2500 || currentProgress == 5000)
-        {
-            characterController.UpdateSprite(currentProgress);
-        }
+        characterController.UpdateSprite(progressManager.CurrentProgress, progressManager.MaxProgress);
     }
 
     private void OnSplashScreenClick()
